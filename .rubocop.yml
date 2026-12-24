@@ -1,2 +1,12 @@
 inherit_gem:
   rubocop-discourse: stree-compat.yml
+
+Discourse/RequestSpecStructure:
+  Enabled: true
+
+Discourse/UseSafeHttpClient:
+  inherit_mode:
+    merge:
+      - Exclude
+  Exclude:
+    - "plugin.rb"
